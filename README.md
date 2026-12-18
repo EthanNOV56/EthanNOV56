@@ -10,14 +10,11 @@
 
 ### `01` · Numerical & Quant Stack
 
-Pure-Rust foundations for statistical computing, tree ensembles, and quantitative research.
-
-<!-- LinearSpan (uncomment when public):
-| [**LinearSpan**](https://github.com/EthanNOV56/linearspan) | Pure-Rust dual-layout numerical linear algebra workspace — zero-allocation hot loops, AVX2+FMA kernels, dense & sparse solvers. | [Docs](https://linearspan.ethannov56.dev) · [Repo](https://github.com/EthanNOV56/linearspan) |
--->
+Pure-Rust foundations for numerical linear algebra, statistical computing, tree ensembles, and quantitative research.
 
 | Project | Focus | Links |
 | :--- | :--- | :--- |
+| [**LinearSpan**](https://github.com/EthanNOV56/LinearSpan) | Pure-Rust dual-layout numerical linear algebra workspace — zero-allocation hot loops, AVX2+FMA kernels, dense & sparse solvers. | <!-- [Docs](https://linearspan.ethannov56.dev) · -->[Repo](https://github.com/EthanNOV56/LinearSpan) |
 | [**StatOxide**](https://github.com/EthanNOV56/StatOxide) | Pure-Rust statistical computing with composable inference, zero-copy Python & native R surfaces, and the `so-r2` R-to-Rust compiler. | [Docs](https://statoxide.ethannov56.dev) · [crates.io](https://crates.io/crates/statoxide) · [PyPI](https://pypi.org/project/statoxide/)<br>[r&#8209;statoxide](https://github.com/EthanNOV56/r-statoxide) · [R&#8209;universe](https://ethannov56.r-universe.dev) |
 | [**ArborSum**](https://github.com/EthanNOV56/ArborSum) | Pure-Rust reference implementation for tree models — histogram GBDT, Random Forest, ExtraTrees, Isolation Forest, exact TreeSHAP, and LightGBM/XGBoost codecs. | [Docs](https://arborsum.ethannov56.dev) · [crates.io](https://crates.io/crates/arborsum) |
 | [**alfa.rs**](https://github.com/EthanNOV56/alfa.rs) | Point-in-time quantitative research, factor mining, convex portfolio optimization, and realistic execution in Rust with zero-copy Python bindings. | [Docs](https://alfars.ethannov56.dev) · [crates.io](https://crates.io/crates/alfars) · [PyPI](https://pypi.org/project/alfars/) |
