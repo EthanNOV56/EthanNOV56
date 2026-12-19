@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" fill="none">
+  <title>Numerical &amp; Quant Stack Dependency Topology (Light)</title>
+  <defs>
+    <pattern id="stack-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(20,23,28,0.035)" stroke-width="1"/>
+    </pattern>
+    <clipPath id="stack-clip-light">
+      <rect x="0.75" y="0.75" width="958.5" height="274.5" rx="14"/>
+    </clipPath>
+    <marker id="arrow-active-light" viewBox="0 0 9 9" refX="7" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1.5 1.5L7.5 4.5L1.5 7.5" fill="none" stroke="#3b434f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-migrating-light" viewBox="0 0 9 9" refX="7" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1.5 1.5L7.5 4.5L1.5 7.5" fill="none" stroke="#7c8696" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#stack-clip-light)">
+    <rect width="960" height="276" fill="#f9f8f4"/>
+    <rect width="960" height="276" fill="url(#stack-grid-light)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="274.5" rx="14" stroke="rgba(20,23,28,0.12)" stroke-width="1.5"/>
+
+  <!-- Header & Legend -->
+  <text x="36" y="33" fill="#646e7d" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9">STACK TOPOLOGY</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#4b5563">
+    <line x1="734" y1="29" x2="756" y2="29" stroke="#3b434f" stroke-width="1.6"/>
+    <path d="M753 26L758 29L753 32" fill="none" stroke="#3b434f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="765" y="33">Active</text>
+
+    <line x1="822" y1="29" x2="844" y2="29" stroke="#7c8696" stroke-width="1.6" stroke-dasharray="3.5 3"/>
+    <path d="M841 26L846 29L841 32" fill="none" stroke="#7c8696" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="853" y="33" fill="#646e7d">Migrating</text>
+  </g>
+
+  <line x1="36" y1="48" x2="924" y2="48" stroke="rgba(20,23,28,0.08)" stroke-width="1"/>
+
+  <!-- Active Edges (solid) -->
+  <g fill="none" stroke="#3b434f" stroke-width="1.6" opacity="0.82">
+    <path d="M 223 138 L 268 138" marker-end="url(#arrow-active-light)"/>
+    <path d="M 457 138 L 502 138" marker-end="url(#arrow-active-light)"/>
+    <path d="M 691 138 L 736 138" marker-end="url(#arrow-active-light)"/>
+    <path d="M 385 104 C 419 56, 775 56, 809 102" marker-end="url(#arrow-active-light)"/>
+  </g>
+
+  <!-- Migrating Edges onto LinearSpan (dashed) -->
+  <g fill="none" stroke="#7c8696" stroke-width="1.5" stroke-dasharray="4.5 4" opacity="0.9">
+    <path d="M 151 172 C 187 216, 539 216, 575 174" marker-end="url(#arrow-migrating-light)"/>
+    <path d="M 107 172 C 155 258, 805 258, 853 174" marker-end="url(#arrow-migrating-light)"/>
+  </g>
+
+  <!-- Node 00: LinearSpan -->
+  <g transform="translate(36, 104)">
+    <rect width="186" height="68" rx="10" fill="#ffffff" stroke="rgba(37,61,250,0.30)" stroke-width="1.2"/>
+    <rect x="14" y="0.6" width="158" height="2.4" rx="1.2" fill="#253dfa" opacity="0.85"/>
+    <circle cx="18" cy="24" r="4" fill="#253dfa"/>
+    <text x="30" y="29" fill="#14171c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.2">LinearSpan</text>
+    <text x="171" y="28" text-anchor="end" fill="#8c95a3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="600">00</text>
+    <text x="15" y="51" fill="#646e7d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="500">Linear algebra</text>
+  </g>
+
+  <!-- Node 01: ArborSum -->
+  <g transform="translate(270, 104)">
+    <rect width="186" height="68" rx="10" fill="#ffffff" stroke="rgba(0,118,91,0.30)" stroke-width="1.2"/>
+    <rect x="14" y="0.6" width="158" height="2.4" rx="1.2" fill="#00765b" opacity="0.85"/>
+    <circle cx="18" cy="24" r="4" fill="#00765b"/>
+    <text x="30" y="29" fill="#14171c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.2">ArborSum</text>
+    <text x="171" y="28" text-anchor="end" fill="#8c95a3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="600">01</text>
+    <text x="15" y="51" fill="#646e7d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="500">Tree models</text>
+  </g>
+
+  <!-- Node 02: StatOxide -->
+  <g transform="translate(504, 104)">
+    <rect width="186" height="68" rx="10" fill="#ffffff" stroke="rgba(229,71,28,0.30)" stroke-width="1.2"/>
+    <rect x="14" y="0.6" width="158" height="2.4" rx="1.2" fill="#e5471c" opacity="0.85"/>
+    <circle cx="18" cy="24" r="4" fill="#e5471c"/>
+    <text x="30" y="29" fill="#14171c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.2">StatOxide</text>
+    <text x="171" y="28" text-anchor="end" fill="#8c95a3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="600">02</text>
+    <text x="15" y="51" fill="#646e7d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="500">Statistical computing</text>
+  </g>
+
+  <!-- Node 03: alfa.rs -->
+  <g transform="translate(738, 104)">
+    <rect width="186" height="68" rx="10" fill="#ffffff" stroke="rgba(200,61,23,0.30)" stroke-width="1.2"/>
+    <rect x="14" y="0.6" width="158" height="2.4" rx="1.2" fill="#c83d17" opacity="0.85"/>
+    <circle cx="18" cy="24" r="4" fill="#c83d17"/>
+    <text x="30" y="29" fill="#14171c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.2">alfa.rs</text>
+    <text x="171" y="28" text-anchor="end" fill="#8c95a3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="600">03</text>
+    <text x="15" y="51" fill="#646e7d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="500">Quant research</text>
+  </g>
+</svg>
